@@ -1,0 +1,78 @@
+div{
+    padding: 6px 6px;
+}
+
+table {
+overflow: hidden;
+width: 100%;
+margin-top: 20px;
+}
+
+th, td {
+border-collapse: collapse;
+background: white;
+border-radius: 6px;
+overflow: hidden;
+margin-top: 20px;
+text-align: left;
+}
+
+th{
+padding: 12px 16px;
+}
+
+td{
+padding: 6px 8px;
+}
+
+h1{
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 30px; 
+}
+
+input, select {
+    padding: 8px 12px;
+    border: 1px solid #d2d2d7;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    background: white;
+}
+input:focus, select:focus {
+    outline: none;
+    border-color: #0071e3;
+    box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.2);
+}
+
+button{
+    background: #0071e3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 22px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #0077ed;
+}
+
+body {
+    background: #f5f5f7;
+    margin: 0 auto;
+    font-family: BlinkMacSystemFont, Arial, sans-serif;
+    color: #1d1d1f;
+    max-width: 700px;
+    padding: 20px 20px;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}

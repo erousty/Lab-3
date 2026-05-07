@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!--Терешкин 25ВП1 Вариант 23-->
+<html>
+    <head>
+        <title>Конвертер BTC/Rub</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/styles.css">
+        <script src="js/main.js" defer></script>
+    </head>
+    <body>
+        <div>Лабораторная работа № 3 Терешкин Алексей 25ВП1 вариант 23</div>
+        <h2>Задание:</h2>
+        <div>Конвертер курса криптовалюты B ↔ руб (сконвертированные
+            значения должны добавляться в таблицу на странице после выполнения
+            конвертации).
+        </div>
+        <h1>Конвертер BTC ⇄ Rub</h1>
+        <p>Сумма: <input type="number" id="amount"></p>
+                <p>Тип ковертации: <select id="transfer">
+                        <option value="rtb">Из Rub в BTC</option>
+                        <option value="btr">Из BTC в Rub</option>
+            </select>
+        </p> 
+        <button id="convert">Конвертировать</button>
+        <table id="result">
+            <thead>
+                <tr>
+                    <th>№</th>
+                    <th>Сумма</th>
+                    <th>Из</th>
+                    <th>В</th>                    
+                    <th>Результат</th>
+                </tr>
+            </thead>
+            <tbody id="result-body">
+            </tbody>
+        </table>
+    </body>
+</html>
